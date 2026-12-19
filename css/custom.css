@@ -13,9 +13,9 @@ img {
   --bs-font-sans-serif: "Poppins", sans-serif;
   /* warna */
   --bumdes-primary-soft: #dcfce7;
-  --bumdes-primary: #15803d; /* hijau utama */
-  --bumdes-primary-dark: #14532d; /* hijau gelap saat hover */
-  --bumdes-accent: #d97706; /* aksen hangat pendukung */
+  --bumdes-primary: #15803d;
+  --bumdes-primary-dark: #14532d;
+  --bumdes-accent: #d97706; 
   --bumdes-text-dark: #0f172a;
   --bumdes-text-muted: #475569;
   --bumdes-badge-text: #78350f;
